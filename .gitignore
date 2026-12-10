@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.log
+.DS_Store
+supabase/.temp/
+supabase/.env*
+node_modules/
